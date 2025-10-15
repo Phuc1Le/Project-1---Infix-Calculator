@@ -1,0 +1,5 @@
+Name: Le Hong Phuc (Phillip)
+Email: ple6@u.rochester.edu
+Mobile Phone: 585 305 5825
+PS D:\CSC 172\Lab\Project1> javac URCalculator.java
+PS D:\CSC 172\Lab\Project1> java URCalculator infix_expr_short.txt results.txt
